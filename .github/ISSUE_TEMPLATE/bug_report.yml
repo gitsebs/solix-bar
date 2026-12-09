@@ -1,0 +1,55 @@
+name: Bug Report
+description: Report a crash, Bluetooth connection issue, or incorrect telemetry/control behavior
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug! **Please redact your device serial number and BLE MAC address** before pasting logs or reports.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open SolixBar from the menu bar
+        2. Toggle Car Socket ON
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: macos_version
+    attributes:
+      label: macOS version & Mac architecture
+      placeholder: e.g. macOS 15.3 (Apple Silicon M3)
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: SolixBar version
+      placeholder: e.g. v0.1.0 or commit SHA
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Anker SOLIX model & firmware
+      placeholder: e.g. C300 DC (A1726), firmware vX.Y.Z
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Quick checks
+      options:
+        - label: Confirmed the Anker mobile app is closed nearby (C300 DC allows one BLE client at a time)
+        - label: Confirmed Wi-Fi is off or the physical IoT button was pressed to wake BLE
+        - label: Redacted serial number and BLE MAC address from any attached logs

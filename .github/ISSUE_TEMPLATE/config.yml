@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Protocol Discussions (anker-solix-api)
+    url: https://github.com/thomluther/anker-solix-api/discussions
+    about: Upstream community reverse-engineering discussions for Anker SOLIX BLE & MQTT protocols.

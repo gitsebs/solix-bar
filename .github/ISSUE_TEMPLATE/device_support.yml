@@ -1,0 +1,30 @@
+name: Device Support Request
+description: Request or contribute BLE protocol support for another Anker SOLIX power station
+title: "[Device]: "
+labels: ["device-support"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        SolixBar currently targets the **Anker SOLIX C300 DC (A1726)**. Adding another model usually requires its BLE advertisement product code, telemetry TLV map, and command IDs.
+        **Please redact your real serial number and MAC address** before posting captures.
+  - type: input
+    id: model
+    attributes:
+      label: Power station model & product number
+      placeholder: e.g. Anker SOLIX C300 AC (A1722) or C1000 (A1761)
+    validations:
+      required: true
+  - type: textarea
+    id: protocol_info
+    attributes:
+      label: Known protocol details or references
+      description: Link any relevant `SolixBLE` / `anker-solix-api` telemetry definitions, advertisement bytes (redacted), or port layouts.
+    validations:
+      required: true
+  - type: checkboxes
+    id: testing
+    attributes:
+      label: Hardware access
+      options:
+        - label: I own this unit and can test development builds locally on macOS
